@@ -1,1 +1,1 @@
-Welcome to the Graphics wiki!
+Repository of various graphics for use on Indigo control pages.
