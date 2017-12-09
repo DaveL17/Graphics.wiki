@@ -1,1 +1,1 @@
-foo
+[Glossy Black](glossy-black.md)
