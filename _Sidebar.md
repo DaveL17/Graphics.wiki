@@ -1,1 +1,2 @@
-[Glossy Black](glossy-black.md)
+[glossy black](glossy-black.md)  
+[home](home.md)
