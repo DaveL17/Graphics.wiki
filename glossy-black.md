@@ -1,3 +1,8 @@
 Glossy Black Round:
 
-![Contact Sheet](img/contact-sheet.png)
+![Contact Sheet Round](img/contact-sheet-round.png)
+
+Glossy Black Square:
+
+![Contact Sheet Square](img/contact-sheet-square.png)
+
