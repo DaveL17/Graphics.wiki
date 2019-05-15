@@ -9,3 +9,4 @@ Glossy Black Square:
 Glossy Black Slider:
 
 ![Contact Sheet Slider](img/contact_sheet_glossy_black_slider.png)
+
