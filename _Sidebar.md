@@ -1,4 +1,5 @@
 [home](https://github.com/DaveL17/Graphics/wiki/home)  
-[glossy black](https://github.com/DaveL17/Graphics/wiki/glossy-black)  
-[purple](https://github.com/DaveL17/Graphics/wiki/purple)  
-[tutorials](https://github.com/DaveL17/Graphics/wiki/tutorials)  
+[aviation](https://github.com/DaveL17/Graphics/wiki/aviation.md)  
+[glossy black](https://github.com/DaveL17/Graphics/wiki/glossy-black.md)  
+[purple](https://github.com/DaveL17/Graphics/wiki/purple.md)  
+[tutorials](https://github.com/DaveL17/Graphics/wiki/tutorials.md)  
