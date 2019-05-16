@@ -27,5 +27,3 @@ Scale Face Three Quarter Window:
 
 Scale Face Full Window:  
 ![Alert Red Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/scale_face_full_window.png)    
-
-
