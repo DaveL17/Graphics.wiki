@@ -1,19 +1,31 @@
-Aviation Alert: 
+Aviation Alert (sample): 
  
-![Alert Black](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertBlack.png) 
+![Alert Black](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertBlack.png) 
+![Alert Black Half](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertBlackHalf.png) 
+![Alert Black Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertBlackQuarter.png)    
 
-![Alert Black Half](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertBlackHalf.png) 
+![Alert Green](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertGreen.png) 
+![Alert Green Half](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertGreenHalf.png) 
+![AlertGreen Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertGreenQuarter.png)  
 
-![Alert Black Quarter](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertBlackQuarter.png)    
+![Alert Red](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertRed.png) 
+![Alert Red Half](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertRedHalf.png) 
+![Alert Red Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/WUaviationAlertRedQuarter.png)    
 
-![Alert Green](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertGreen.png) 
+Aviation Contact Sheet:  
+  Note that the example of how to construct a graphic are contained within the
+contact sheet.
+![Alert Red Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/aviation_contact_sheet.png)    
 
-![Alert Green Half](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertGreenHalf.png) 
+Gauge Set:  
+![Alert Red Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/gauge_set.png)    
 
-![AlertGreen Quarter](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertGreenQuarter.png)  
 
-![Alert Red](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertRed.png) 
+Scale Face Three Quarter Window:  
+![Alert Red Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/scale_face_three_quarter_window.png)    
 
-![Alert Red Half](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertRedHalf.png) 
 
-![Alert Red Quarter](https://github.com/DaveL17/Graphics/wiki/img/WUaviationAlertRedQuarter.png)    
+Scale Face Full Window:  
+![Alert Red Quarter](https://raw.githubusercontent.com/DaveL17/Graphics/master/theme-aviation/scale_face_full_window.png)    
+
+
