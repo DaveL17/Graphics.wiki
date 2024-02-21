@@ -1,5 +1,5 @@
 # ![Logo](https://github.com/DaveL17/Graphics/wiki/img/graphics_logo.png)
 
-Repository of various graphics for use on Indigo control pages.
+Images and themes for Indigo Home Control Server.
 
-See also the []()
+See the [Wiki](https://github.com/DaveL17/Graphics/wiki) for more.
